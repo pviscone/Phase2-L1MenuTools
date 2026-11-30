@@ -633,10 +633,10 @@ L1_DoubleTkEle4er2p0_SQ_OS_dR_Max1p6:
     - ((leg1.charge*leg2.charge < 0.0) & (leg1.deltaR(leg2) > 0))
     - ((abs(leg2.z0-leg1.z0) < 1) & (leg1.deltaR(leg2) > 0)) # TODO check deltaZ cut (and whether dR > 0 checks are necessary)
   leg1:
-    threshold_cut: offline_pt >= 5
+    threshold_cut: offline_pt >= 6
     obj: L1tkElectron:NoIso:inclusive
   leg2:
-    threshold_cut: offline_pt >= 5
+    threshold_cut: offline_pt >= 6
     obj: L1tkElectron:NoIso:inclusive
 L1_TripleTkEle:
   cross_masks:
