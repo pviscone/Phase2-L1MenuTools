@@ -24,8 +24,8 @@ objects:
 sections:
   - name: 'Muon seeds'
     seeds:
-      L1_SingleTkMu_Barrel:
-        label: 'Single TkMuon (barrel)'
+      L1_SingleTkMu_er0p83:
+        label: 'Single TkMuon ($|\eta|<0.83$)'
         extra_requirements: 'Medium ID'
       L1_SingleTkMu:
         label: 'Single TkMuon'
@@ -39,7 +39,7 @@ sections:
         label: 'Triple TkMuon'
       L1_TripleTkMu_4_2p5_0_OS_Mass_Max12:
         label: 'Triple TkMuon'
-  - name: 'E/gamma seeds'
+  - name: 'Electron/Photon seeds'
     seeds:
       L1_SingleTkEle:
         label: 'Single TkElectron'
@@ -65,9 +65,9 @@ sections:
         label: 'Double TkIsoPhoton'
   - name: 'Tau seeds'
     seeds:
-      L1_SingleTau:
+      L1_SingleCaloTau:
         label: 'Single CaloTau'
-      L1_DoubleTau:
+      L1_DoubleCaloTau:
         label: 'Double CaloTau'
       L1_DoubleIsoTau:
         label: 'Double PuppiTau'
@@ -85,7 +85,7 @@ sections:
         label: 'Puppi\HT'
         # AR25 quoted the HT jet definition ('jets: $|\eta|<2.4$, $\pt>30$');
         # add it back as `requirements` once confirmed for the SC4 sums.
-  - name: 'Missing energy seeds'
+  - name: 'Missing Transverse Energy (MET) seeds'
     seeds:
       L1_MET:
         label: 'Puppi\ETmiss'
@@ -141,7 +141,20 @@ sections:
         label: 'DoublePuppiJet-Puppi\ETmiss'
   - name: 'Displaced muon seeds'
     seeds:
-      L1_SingleDispMu_BMTF:
-        label: 'Single Displaced Muon (barrel)'
+      L1_SingleDispMu_er0p83:
+        label: 'Single Displaced Muon ($|\eta|<0.83$)'
       L1_DoubleDispMu:
         label: 'Double Displaced Muon'
+  - name: 'Soft Electron seeds for BPH'
+    seeds:
+
+  - name: "Soft Electron seeds"
+    seeds:
+      L1_DoubleTkEle0er1p4_SQ_OS_dR_Max1p4:
+        label: 'AAA'
+
+  #- name: "Cross-Lepton seeds"
+  #  seeds: 
+
+  #- name: "Cross-Hadronic seeds"
+  #  seeds:
