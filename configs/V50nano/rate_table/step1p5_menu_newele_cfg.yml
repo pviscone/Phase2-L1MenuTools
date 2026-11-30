@@ -270,16 +270,6 @@ L1_TkMu7_TkEle20:
   leg2:
     threshold_cut: offline_pt >= 24.0
     obj: L1tkElectron:NoIso:inclusive
-L1_TkMu20_TkEle10:
-  cross_masks:
-    - abs(leg2.z0-leg1.z0) < 1
-    - abs(leg2.eta) < 2.5
-  leg1:
-    threshold_cut: offline_pt >= 23.0
-    obj: L1gmtTkMuon:VLoose
-  leg2:
-    threshold_cut: offline_pt >= 13.0
-    obj: L1tkElectron:NoIso:inclusive
 # L1_TkMu_TkEleIso: # remove following cristina's suggestion
 #   cross_masks:
 #     - abs(leg2.z0-leg1.z0) < 1
