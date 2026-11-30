@@ -684,10 +684,10 @@ L1_TkMu7_TkEle20:
     - abs(leg2.z0-leg1.z0) < 1
     - abs(leg2.eta) < 2.5
   leg1:
-    threshold_cut: offline_pt >= 5
+    threshold_cut: offline_pt >= 9
     obj: L1gmtTkMuon:VLoose
   leg2:
-    threshold_cut: offline_pt >= 5
+    threshold_cut: offline_pt >= 9
     obj: L1tkElectron:NoIso:inclusive
 
 L1_TkMu_DoubleTkEle:
@@ -697,13 +697,13 @@ L1_TkMu_DoubleTkEle:
     - abs(leg2.eta) < 2.5
     - abs(leg3.eta) < 2.5
   leg1:
-    threshold_cut: offline_pt >= 8
+    threshold_cut: offline_pt >= 7
     obj: L1gmtTkMuon:VLoose
   leg2:
-    threshold_cut: offline_pt >= 5.0
+    threshold_cut: offline_pt >= 7.0
     obj: L1tkElectron:NoIso:inclusive
   leg3:
-    threshold_cut: offline_pt >= 5.0
+    threshold_cut: offline_pt >= 7.0
     obj: L1tkElectron:NoIso:inclusive
 L1_DoubleTkMu_TkEle:
   cross_masks:
@@ -717,7 +717,7 @@ L1_DoubleTkMu_TkEle:
     threshold_cut: offline_pt >= 7
     obj: L1gmtTkMuon:VLoose
   leg3:
-    threshold_cut: offline_pt >= 5.0
+    threshold_cut: offline_pt >= 7.0
     obj: L1tkElectron:NoIso:inclusive
 L1_DoubleTkMu_DoubleTkEle:
   cross_masks:
@@ -752,7 +752,7 @@ L1_TkEle6_HT240:
     threshold_cut: null
     obj: L1PV:default
   leg2:
-    threshold_cut: offline_pt >= 5
+    threshold_cut: offline_pt >= 8
     obj: L1tkElectron:NoIso:inclusive
   leg3:
     threshold_cut: offline_pt >= 329.0 # was 320 in Run 2 offline

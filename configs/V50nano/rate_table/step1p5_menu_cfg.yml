@@ -1,5 +1,5 @@
 # Run 3 Pure Muons
-L1_SingleTkMu_Barrel:
+L1_SingleTkMu_er0p83:
   cross_masks:
     - (abs(leg1.eta) < 0.83)
   leg1:
@@ -178,13 +178,13 @@ L1_DoubleEGEle:
     obj: L1EG:default:inclusive
 
 # Run 3 Pure Tau - TODO: fix scalings (important here)
-L1_SingleTau:
+L1_SingleCaloTau:
   cross_masks: 
     - (abs(leg1.eta) < 2.1)
   leg1:
     threshold_cut: offline_pt >= 153.0
     obj: L1caloTau:default
-L1_DoubleTau:
+L1_DoubleCaloTau:
   cross_masks:
     - (abs(leg1.eta) < 2.1)
     - (abs(leg2.eta) < 2.1)
@@ -597,7 +597,7 @@ L1_DoubleJet_MET:
     obj: L1puppiMET:default
 
 # Run 3 Displaced
-L1_SingleDispMu_BMTF:
+L1_SingleDispMu_er0p83:
   cross_masks:
     - (abs(leg1.eta) < 0.83)
   leg1:
