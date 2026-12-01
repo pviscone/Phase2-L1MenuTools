@@ -795,7 +795,7 @@ def render_table(
         "        [Seed], "
         "[#align(center)[Offline\\ thresholds\\ [GeV]]], "
         + online_header
-        + f"[#align(center)[Rate at PU {pu}\\ [kHz]]], "
+        + f"[#align(center)[Rate at\\ PU {pu}\\ [kHz]]], "
         "[#align(center)[Additional\\ requirements]],",
         "      ),",
     ]

@@ -89,6 +89,22 @@ sections:
     seeds:
       L1_MET:
         label: 'Puppi\ETmiss'
+  - name: 'Cross hadronic seeds'
+    seeds:
+      L1_DoubleIsoTau_Jet:
+        label: 'DoublePuppiTau-PuppiJet'
+  - name: 'Cross-lepton seeds'
+    seeds:
+      L1_TkMu7_TkEle20:
+        label: 'TkMuon-TkElectron'
+      L1_TkMu20_TkEle10:
+        label: 'TkMuon-TkElectron'
+      L1_TkMu_DoubleTkEle:
+        label: 'TkMuon-DoubleTkElectron'
+      L1_DoubleTkMu_TkEle:
+        label: 'DoubleTkMuon-TkElectron'
+      L1_DoubleTkMu_DoubleTkEle:
+        label: 'DoubleTkMuon-DoubleTkElectron'
   - name: 'Cross hadronic-lepton seeds'
     seeds:
       L1_TkMu6_HT240:
@@ -105,14 +121,12 @@ sections:
         label: 'DoubleTkMuon-Puppi\ETmiss-Puppi\HT'
       L1_TkMu_IsoTau:
         label: 'TkMuon-PuppiTau'
+      L1_DoubleTkEle_HT:
+        label: 'DoubleTkElectron-Puppi\HT'
       L1_TkEleIso_HT:
         label: 'TkIsoElectron-Puppi\HT'
       L1_TkEleIso_IsoTau:
         label: 'TkIsoElectron-PuppiTau'
-  - name: 'Cross hadronic seeds'
-    seeds:
-      L1_DoubleIsoTau_Jet:
-        label: 'DoublePuppiTau-PuppiJet'
   - name: 'VBF seeds'
     seeds:
       L1_DoubleJet_Mass_Min1000:
@@ -131,39 +145,3 @@ sections:
         label: 'Single Displaced Muon ($|\eta|<0.83$)'
       L1_DoubleDispMu:
         label: 'Double Displaced Muon'
-  - name: 'Soft Electron seeds for BPH'
-    seeds:
-      L1_DoubleTkEle0er1p4_SQ_OS_dR_Max1p4:
-        label: 'DoubleTkElectron'
-      L1_DoubleTkEle4er2p0_SQ_OS_dR_Max1p6:
-        label: 'DoubleTkElectron'
-      L1_TripleTkEle_4_2p5_0_OS_Mass_Max12:
-        label: 'TripleTkElectron'
-  - name: 'Soft Electron seeds'
-    seeds:
-      L1_TripleTkEle:
-        label: 'TripleTkElectron'
-  - name: 'Cross-lepton seeds'
-    seeds:
-      L1_TkMu7_TkEle20:
-        label: 'TkMuon-TkElectron'
-      L1_TkMu_DoubleTkEle:
-        label: 'TkMuon-DoubleTkElectron'
-      L1_DoubleTkMu_TkEle:
-        label: 'DoubleTkMuon-TkElectron'
-      L1_DoubleTkMu_DoubleTkEle:
-        label: 'DoubleTkMuon-DoubleTkElectron'
-  - name: 'Cross-Hadronic seeds'
-    seeds:
-      L1_DoubleTkEle_HT:
-        label: 'DoubleTkElectron-Puppi\HT'
-      L1_TkEle6_HT240:
-        label: 'TkElectron-Puppi\HT'
-      L1_TkEle12_HT150:
-        label: 'TkElectron-Puppi\HT'
-      L1_DoubleTkEle_Jet:
-        label: 'DoubleTkElectron-PuppiJet'
-      L1_TkEle_Jet_MET:
-        label: 'TkElectron-PuppiJet-Puppi\ETmiss'
-      L1_DoubleTkEle_MET_HT:
-        label: 'DoubleTkElectron-Puppi\ETmiss-Puppi\HT'
